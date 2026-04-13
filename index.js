@@ -11,7 +11,7 @@ app.use("/users",userRoute)
 app.get("/check",(req,res)=>{
     res.send("server is running")
 })
-mongoose.connect("mongodb://localhost:27017").then((res)=>{
+mongoose.connect("mongodb+srv://gouthamvenkatesh21_db_user:Goutham21@test.kxwfdfe.mongodb.net/").then((res)=>{
     server.listen(3000,()=>{
         console.log("server is running on port 3000")
     })
